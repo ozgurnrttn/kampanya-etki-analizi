@@ -5,6 +5,17 @@ e-postası, kadın ürünleri e-postası, e-posta yok. Sonuçlar e-postadan sonr
 
 **Rapor:** https://ozgurnurettinozturk.com/kampanya-etki-analizi
 
+<!-- ozet -->
+## Özet
+
+| | |
+|---|---|
+| **Sorun** | Kampanya raporları e-posta alan müşterilerin harcamasını kampanyaya yazar, ama bu müşterilerin bir kısmı e-posta olmasa da alışveriş yapacaktı. Kampanya gerçekte ne kazandırdı ve kime işe yaradı? |
+| **Yaklaşım** | Müşterilerin rastgele gruplara ayrıldığı 64.000 kişilik bir e-posta deneyinde etkiyi kontrol grubuyla ölçtüm, etkiyi müşteri gruplarına göre ayırdım ve bir hedefleme modelini (T-learner) “herkese aynı e-posta” kuralıyla karşılaştırdım. |
+| **Bulgu** | Erkek ürünleri e-postası müşteri başına harcamayı %118 artırdı, ama e-posta alanların harcamasının yalnızca %54'ü kampanyadan geliyor. Kadın ürünleri e-postası yalnızca erkek ürünü almış müşterilerde neredeyse hiç işe yaramadı. Hedefleme modeli herkese aynı e-postayı göndermekten iyi çıkmadı. |
+| **Önerilen aksiyon** | Her kampanyada rastgele bir kontrol grubu tutup etkiyi artımlı olarak raporlamak; kadın ürünleri e-postasını yalnızca erkek ürünü alan müşterilere göndermemek; hedefleme modeline ancak müşteriler arasında etki farkı görüldüğünde yatırım yapmak. |
+<!-- /ozet -->
+
 ## Sonuçlar
 
 | Etki (e-posta yok grubuna göre) | Erkek e-postası | Kadın e-postası |
