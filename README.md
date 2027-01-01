@@ -3,7 +3,7 @@
 64.000 müşterinin rastgele üç gruba ayrıldığı bir e-posta kampanyası deneyinin analizi: erkek ürünleri
 e-postası, kadın ürünleri e-postası, e-posta yok. Sonuçlar e-postadan sonraki iki haftayı kapsıyor.
 
-**Rapor:** https://ozgurnurettinozturk.com/kampanya-etki-analizi
+**Rapor:** https://ozgurnurettinozturk.com/projeler/kampanya-etki-analizi
 
 <!-- ozet -->
 ## Özet
